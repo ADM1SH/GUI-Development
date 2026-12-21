@@ -1,6 +1,6 @@
 #include <gtk/gtk.h>
 
-/* ADM UI Kit v3.0 "Archive" look. Light theme only.
+/* ADM UI Kit v3.1.1 "Archive" look. Light theme only.
  * Colours: paper #F4F1E8, ink #13211D, on-primary #FFFEFA, focus #1E3A8A. */
 static const char *ADM_CSS =
     "window {"

@@ -5,7 +5,7 @@ gi.require_version('Gtk', '4.0')
 gi.require_version('Gdk', '4.0')
 from gi.repository import Gdk, Gtk
 
-# ADM UI Kit v3.0 "Archive" look. Light theme only.
+# ADM UI Kit v3.1.1 "Archive" look. Light theme only.
 # Colours: paper #F4F1E8, ink #13211D, on-primary #FFFEFA, focus #1E3A8A.
 ADM_CSS = """
 window {
